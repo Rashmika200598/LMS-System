@@ -1,0 +1,60 @@
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Pacifico&family=Story+Script&display=swap');
+
+    
+    .title {
+      font-family: "Montserrat Alternates", sans-serif;
+      font-weight: 1000;
+      text-transform: uppercase;
+    }
+
+    .navbar {
+      background-color: #0d6efd;
+    }
+
+    .navbar-brand,
+    .nav-link {
+      color: #fff !important;
+      transition: all 0.6s ease-out;
+    }
+
+    .hero {
+      padding: 60px 0;
+      text-align: center;
+      background-color: #ffffff;
+    }
+
+    .task-card {
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background-color: #0d6efd;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 40px;
+    }
+
+    .b1 {
+      background-color: #07e316;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      transition: all 0.8s ease-in-out;
+      height: 40px;
+    }
+
+    .b1:hover {
+      background-color: #e7eb16;
+      color: #fff;
+    }
+
+    .MBody {
+    background-color: #74EBD5;
+    background-image: linear-gradient(90deg, #74EBD5 0%, #9FACE6 100%);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

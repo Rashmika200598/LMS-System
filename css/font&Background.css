@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Pacifico&family=Story+Script&display=swap');
+
+.hBoday {
+    background-color: #74EBD5;
+    background-image: linear-gradient(90deg, #74EBD5 0%, #9FACE6 100%);
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.Mbody {
+      background-color: #74EBD5;
+    background-image: linear-gradient(90deg, #74EBD5 0%, #9FACE6 100%); 
+    background-size: cover;
+    background-position: center;
+    /* background-repeat: no-repeat; */
+}
+
+.tt {
+    font-family: "Montserrat Alternates", sans-serif;
+
+}
+
+.li1 {
+    color: white;
+    margin: auto;
+}
+
+* {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.div1 {
+    font-weight: 800;
+    background-color: white;
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 15px;
+    display: block;
+    text-align: center;
+    transition: all 0.6s ease-in-out;
+    margin: auto;
+    border-radius: 30px;
+}
+
+.nbt {
+
+    background-color: #bb33d6;
+    color: #fff;
+    font-size: 15px;
+    padding: 10px 45px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin: 0 auto;
+    cursor: pointer;
+    display: block;
+    transition: all 0.8s ease-in-out;
+
+}
+
+.nbt:hover {
+    background-color: #ce182a;
+}
+
+.gbtn {
+    background-color: #7cd633;
+    color: #fff;
+    font-size: 15px;
+    padding: 10px 45px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin: 0 auto;
+    cursor: pointer;
+    display: block;
+    transition: all 0.8s ease-in-out;
+}
+
+.gbtn:hover {
+    background-color: #e7eb16;
+}
