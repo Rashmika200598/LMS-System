@@ -1,9 +1,13 @@
 <?php
+include "connection.php";
 
 $Tid = $_POST["Tid"];
 $Question = $_POST["q1"];
 $CorrectAnswer = $_POST["ac"];
+$Answer1 = $_POST["a1"];
+$Answer2 = $_POST["a2"];
 $Answer3 = $_POST["a3"];
+$Answer4 = $_POST["a4"];
 
 if (empty($Tid)) {
     echo ("Oops Something Went Wrong!!..");

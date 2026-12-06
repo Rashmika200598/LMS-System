@@ -201,8 +201,8 @@ if (session_status() === PHP_SESSION_NONE) {
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
     <script>
-        const API_KEY = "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";
-        const MODEL_ID = "stepfun/step-3.5-flash:free";
+        const API_KEY = "---";
+        const MODEL_ID = "****";
 
         const chatWindow = document.getElementById('chat-window');
         const userInput = document.getElementById('userInput');
